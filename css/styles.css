@@ -1,9 +1,9 @@
 @import "variables.css";
 
-:root {
+/* :root {
   --colourBgMain: #414833;
   --colourBgComplementary: floralwhite;
-}
+} */
 
 * {
   margin: 0;
@@ -12,13 +12,12 @@
 }
 
 body {
-font-family: var(--fontTitle);
+font-family: var(--fontMain);
 
   > header,
   > footer {
     padding: 0.5rem 1rem;
     text-align: center;
-
     color: var(--colourBgComplementary);
     background-color: var(--colourBgMain);
   }
